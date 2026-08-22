@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Machine Spare Part Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>AD Machine Spare Parts</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <!-- Images only -->
+        <div class="slider">
+          <div class="slide">
+            <img src="images/laser_background.jpeg" alt="Machine" />
+          </div>
+
+          <div class="slide">
+            <img src="images/gears_background.jpg" alt="Machine" />
+          </div>
+
+          <div class="slide">
+            <img src="images/cnc-turning-service-scaled.jpeg" alt="Machine" />
+          </div>
+        </div>
+
+        <!-- Fixed text -->
+        <div class="hero-text">
+          <h1>Quality Machine Spare Parts</h1>
+
+          <p>
+            Find reliable spare parts for heavy machinery and industrial
+            equipment.
+          </p>
+
+          <a href="#products">View Products</a>
+        </div>
+
+        <!-- Arrows -->
+        <button class="prev" id="prev">&#10094;</button>
+        <button class="next" id="next">&#10095;</button>
+
+        <!-- Dots -->
+        <div class="dots">
+          <button class="dot active"></button>
+          <button class="dot"></button>
+          <button class="dot"></button>
+        </div>
+      </section>
+      <section class="categories">
+        <h2>Categories</h2>
+        <div class="categories">
+          <button class="category-btn active" data-category="All">All</button>
+
+          <button class="category-btn" data-category="Hydraulic Parts">
+            Hydraulic Parts
+          </button>
+
+          <button class="category-btn" data-category="Engine Parts">
+            Engine Parts
+          </button>
+
+          <button class="category-btn" data-category="Electrical Parts">
+            Electrical Parts
+          </button>
+        </div>
+        <div class="search-box">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Search products..."
+          />
+          <button id="search-btn">⚙</button>
+        </div>
+      </section>
+      <section id="products">
+        <h2>Our Spare Parts</h2>
+        <div id="product-lists"></div>
+      </section>
+      <section id="cart">
+        <h2>Shopping Cart</h2>
+
+        <!-- CART ITEMS -->
+        <div id="cart-items">
+          <p>Your cart is empty.</p>
+        </div>
+
+        <!-- CART TOTAL -->
+        <div class="cart-summary">
+          <h3>
+            Total:
+            <span id="cart-total">0</span> ETB
+          </h3>
+
+          <!-- PAY BUTTON -->
+          <button id="pay-btn" type="button">Pay Now</button>
+        </div>
+
+        <!-- =========================
+       PAYMENT MODAL
+       ========================= -->
+
+        <div id="payment-modal" class="payment-modal">
+          <div class="payment-box">
+            <!-- CLOSE BUTTON -->
+            <button id="close-payment" class="close-btn" type="button">
+              &times;
+            </button>
+
+            <!-- PAYMENT HEADER -->
+            <div class="payment-header">
+              <div class="payment-icon">🛒</div>
+
+              <h2>Complete Your Order</h2>
+
+              <p>Please provide your delivery information</p>
+            </div>
+
+            <!-- PAYMENT FORM -->
+            <form id="payment-form">
+              <!-- =========================
+             CUSTOMER INFORMATION
+             ========================= -->
+
+              <div class="form-section">
+                <h3>👤 Customer Information</h3>
+
+                <!-- NAME -->
+
+                <div class="form-group">
+                  <label for="customer-name"> Full Name </label>
+
+                  <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                  />
+
+                  <small id="name-error"></small>
+                </div>
+
+                <!-- PHONE -->
+
+                <div class="form-group">
+                  <label for="customer-phone"> Phone Number </label>
+
+                  <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="09XXXXXXXX"
+                  />
+
+                  <small id="phone-error"></small>
+                </div>
+              </div>
+              <!-- =========================
+             DELIVERY CHECKBOX
+             ========================= -->
+
+              <div class="delivery-option">
+                <label class="delivery-checkbox">
+                  <input type="checkbox" id="delivery-required" />
+
+                  <span class="delivery-text">
+                    <strong> 🚚 I need delivery </strong>
+
+                    <small> Deliver this order to my selected address </small>
+                  </span>
+                </label>
+              </div>
+
+              <!-- =========================
+             ORDER TOTAL
+             ========================= -->
+
+              <div class="payment-total">
+                <span> Total Amount </span>
+
+                <strong>
+                  <span id="payment-total">0</span>
+                  ETB
+                </strong>
+              </div>
+
+              <!-- =========================
+             CONFIRM ORDER
+             ========================= -->
+
+              <button type="submit" class="confirm-pay-btn">
+                ✓ Confirm Order
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 Machine Spare Parts. All rights reserved.</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

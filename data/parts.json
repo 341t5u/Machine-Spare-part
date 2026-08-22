@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Hydraulic Pump",
+    "category": "Hydraulic Parts",
+    "price": 12500,
+    "image": "hydraulic.jpg",
+    "description": "High-performance hydraulic pump for heavy machinery.",
+    "compatibleMachine": "CAT 320",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Air Filter",
+    "category": "Filters",
+    "price": 850,
+    "image": "airfilter.jpg",
+    "description": "Durable air filter designed to protect the engine from dust.",
+    "compatibleMachine": "Komatsu PC200",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Wheel bearing",
+    "category": "Bearings",
+    "price": 1500,
+    "image": "bearings.jpg",
+    "description": "Heavy-duty bearing for industrial machinery.",
+    "compatibleMachine": "Volvo EC210",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Alternator",
+    "category": "Electrical Parts",
+    "price": 8500,
+    "image": "alternator.jpg",
+    "description": "Reliable alternator for heavy-duty machinery.",
+    "compatibleMachine": "Caterpillar 950",
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "Engine Piston",
+    "category": "Engine Parts",
+    "price": 4500,
+    "image": "piston.jpg",
+    "description": "Durable engine piston designed for heavy machinery.",
+    "compatibleMachine": "Komatsu PC200",
+    "inStock": false
+  }
+]
