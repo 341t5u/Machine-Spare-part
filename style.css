@@ -1,6 +1,4 @@
-/* =====================================================
-   GLOBAL RESET
-===================================================== */
+/* GLOBAL RESET*/
 
 * {
   margin: 0;
@@ -19,9 +17,7 @@ body {
   color: #1e293b;
 }
 
-/* =====================================================
-   HEADER
-===================================================== */
+/* HEADER*/
 
 header {
   display: flex;
@@ -51,9 +47,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
-/* =====================================================
-   HERO / SLIDER
-===================================================== */
+/*HERO / SLIDER*/
 
 .hero {
   position: relative;
@@ -201,9 +195,7 @@ nav a:hover {
   background: white;
 }
 
-/* =====================================================
-   CATEGORIES
-===================================================== */
+/* CATEGORIES*/
 
 .categories {
   padding: 50px 20px;
@@ -241,9 +233,7 @@ nav a:hover {
   color: white;
 }
 
-/* =====================================================
-   SEARCH
-===================================================== */
+/*SEARCH */
 
 .search-box {
   display: flex;
@@ -255,12 +245,9 @@ nav a:hover {
 
 .search-box input {
   width: 450px;
-
   padding: 14px 18px;
-
   border: 1px solid #ddd;
   border-right: none;
-
   border-radius: 6px 0 0 6px;
 
   font-size: 16px;
@@ -292,9 +279,7 @@ nav a:hover {
   background: #1765c0;
 }
 
-/* =====================================================
-   PRODUCTS
-===================================================== */
+/*PRODUCTS*/
 
 #products {
   padding: 50px 20px;
@@ -390,9 +375,7 @@ nav a:hover {
   cursor: not-allowed;
 }
 
-/* =====================================================
-   CART
-===================================================== */
+/*CART */
 
 #cart {
   max-width: 1000px;
@@ -473,9 +456,7 @@ nav a:hover {
   color: #666;
 }
 
-/* =====================================================
-   CART QUANTITY CONTROLS
-===================================================== */
+/*CART QUANTITY CONTROLS*/
 
 .quantity-controls {
   display: flex;
@@ -563,9 +544,7 @@ nav a:hover {
   transform: scale(1.05);
 }
 
-/* =====================================================
-   CART SUMMARY
-===================================================== */
+/*CART SUMMARY*/
 
 .cart-summary {
   display: flex;
@@ -611,9 +590,7 @@ nav a:hover {
   transform: translateY(-1px);
 }
 
-/* =====================================================
-   PAYMENT MODAL
-===================================================== */
+/*PAYMENT MODAL */
 
 .payment-modal {
   display: none;
@@ -676,9 +653,7 @@ nav a:hover {
   }
 }
 
-/* =====================================================
-   CLOSE BUTTON
-===================================================== */
+/* CLOSE BUTTON*/
 
 .close-btn {
   position: absolute;
@@ -712,9 +687,7 @@ nav a:hover {
   transform: rotate(90deg);
 }
 
-/* =====================================================
-   PAYMENT HEADER
-===================================================== */
+/* PAYMENT HEADER*/
 
 .payment-header {
   text-align: center;
@@ -756,9 +729,7 @@ nav a:hover {
   font-size: 14px;
 }
 
-/* =====================================================
-   FORM
-===================================================== */
+/*FORM*/
 
 .form-section {
   margin-bottom: 22px;
@@ -856,9 +827,7 @@ nav a:hover {
   font-size: 12px;
 }
 
-/* =====================================================
-   DELIVERY
-===================================================== */
+/*DELIVERY*/
 
 .delivery-option {
   margin-bottom: 20px;
@@ -911,90 +880,7 @@ nav a:hover {
   font-size: 12px;
 }
 
-/* =====================================================
-   GOOGLE MAP
-===================================================== */
-
-#map-container {
-  display: none;
-
-  margin-top: 15px;
-}
-
-#map-container.show {
-  display: block;
-}
-
-#map {
-  width: 100%;
-  height: 300px;
-
-  border-radius: 10px;
-
-  overflow: hidden;
-
-  border: 1px solid #cbd5e1;
-}
-
-#choose-location-btn {
-  width: 100%;
-
-  margin-top: 10px;
-
-  padding: 12px;
-
-  border: none;
-
-  border-radius: 8px;
-
-  background: #16a34a;
-
-  color: white;
-
-  font-size: 14px;
-
-  cursor: pointer;
-
-  transition: 0.2s ease;
-}
-
-#choose-location-btn:hover {
-  background: #15803d;
-}
-
-#selected-location {
-  margin-top: 10px;
-
-  font-size: 13px;
-
-  color: #64748b;
-}
-
-#selected-location.success {
-  color: #16a34a;
-
-  font-weight: 600;
-}
-
-#map-error {
-  display: block;
-
-  margin-top: 5px;
-
-  color: #dc2626;
-
-  font-size: 12px;
-}
-
-/* Google Maps link */
-
-#google-maps-link {
-  margin-top: 10px;
-}
-
-/* =====================================================
-   PAYMENT TOTAL
-===================================================== */
+/*PAYMENT TOTAL*/
 
 .payment-total {
   display: flex;
@@ -1024,9 +910,7 @@ nav a:hover {
   color: white;
 }
 
-/* =====================================================
-   CONFIRM PAYMENT BUTTON
-===================================================== */
+/*CONFIRM PAYMENT BUTTON */
 
 .confirm-pay-btn {
   width: 100%;
@@ -1058,9 +942,7 @@ nav a:hover {
   box-shadow: 0 7px 18px rgba(25, 118, 210, 0.3);
 }
 
-/* =====================================================
-   FOOTER
-===================================================== */
+/*FOOTER*/
 
 footer {
   text-align: center;
@@ -1074,9 +956,7 @@ footer {
   color: white;
 }
 
-/* =====================================================
-   RESPONSIVE DESIGN
-===================================================== */
+/*RESPONSIVE DESIGN*/
 
 @media (max-width: 900px) {
   header {
@@ -1195,9 +1075,5 @@ footer {
 
   .form-section {
     padding: 15px;
-  }
-
-  #map {
-    height: 250px;
   }
 }

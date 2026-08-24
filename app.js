@@ -1,6 +1,4 @@
-// =====================================================
 // APPLICATION STATE
-// =====================================================
 
 const state = {
   products: [],
@@ -9,9 +7,7 @@ const state = {
   search: "",
 };
 
-// =====================================================
 // HTML ELEMENTS
-// =====================================================
 
 const productList = document.querySelector("#product-lists");
 const cartItems = document.querySelector("#cart-items");
@@ -44,9 +40,7 @@ const phoneError = document.querySelector("#phone-error");
 
 const paymentTotal = document.querySelector("#payment-total");
 
-// =====================================================
 // IMAGE SLIDER
-// =====================================================
 
 let currentSlide = 0;
 let autoSlide = null;
@@ -114,9 +108,7 @@ dots.forEach(function (dot, index) {
 
 startAutoSlide();
 
-// =====================================================
 // LOCAL STORAGE - CART
-// =====================================================
 
 function loadCartFromStorage() {
   const savedCart = localStorage.getItem("cart");
@@ -150,9 +142,7 @@ function saveCartToStorage() {
   localStorage.setItem("cart", JSON.stringify(cartData));
 }
 
-// =====================================================
 // LOAD PRODUCTS
-// =====================================================
 
 async function loadProducts() {
   try {
@@ -176,9 +166,7 @@ async function loadProducts() {
   }
 }
 
-// =====================================================
 // SEARCH
-// =====================================================
 
 function performSearch() {
   state.search = searchInput.value.trim();
@@ -198,9 +186,7 @@ if (searchInput) {
   });
 }
 
-// =====================================================
 // FILTER PRODUCTS
-// =====================================================
 
 function getFilteredProducts() {
   let products = state.products;
@@ -224,9 +210,7 @@ function getFilteredProducts() {
   return products;
 }
 
-// =====================================================
 // RENDER PRODUCTS
-// =====================================================
 
 function renderProducts() {
   productList.innerHTML = "";
@@ -290,9 +274,7 @@ function renderProducts() {
   });
 }
 
-// =====================================================
 // CART
-// =====================================================
 
 function addToCart(productId) {
   const product = state.products.find(function (product) {
@@ -366,9 +348,7 @@ function removeFromCart(productId) {
   renderCart();
 }
 
-// =====================================================
 // CART TOTAL
-// =====================================================
 
 function calculateCartTotal() {
   return state.cart.reduce(function (total, item) {
@@ -376,9 +356,8 @@ function calculateCartTotal() {
   }, 0);
 }
 
-// =====================================================
 // RENDER CART
-// =====================================================
+
 function renderCart() {
   if (state.cart.length === 0) {
     cartItems.innerHTML = `
@@ -447,9 +426,7 @@ function renderCart() {
   // Display total
   cartTotal.textContent = total.toLocaleString();
 }
-// =====================================================
 // PRODUCT BUTTON EVENTS
-// =====================================================
 
 productList.addEventListener("click", function (event) {
   const button = event.target.closest(".add-cart-btn");
@@ -463,9 +440,7 @@ productList.addEventListener("click", function (event) {
   addToCart(productId);
 });
 
-// =====================================================
 // CART BUTTON EVENTS
-// =====================================================
 
 cartItems.addEventListener("click", function (event) {
   const button = event.target.closest("button");
@@ -489,9 +464,7 @@ cartItems.addEventListener("click", function (event) {
   }
 });
 
-// =====================================================
 // CATEGORY BUTTONS
-// =====================================================
 
 categoryButtons.forEach(function (button) {
   button.addEventListener("click", function () {
@@ -506,9 +479,8 @@ categoryButtons.forEach(function (button) {
     renderProducts();
   });
 });
-// =====================================================
+
 // PAYMENT MODAL
-// =====================================================
 
 function openPaymentModal() {
   if (state.cart.length === 0) {
@@ -554,9 +526,7 @@ if (paymentModal) {
   });
 }
 
-// =====================================================
 // PAYMENT VALIDATION
-// =====================================================
 
 function validatePaymentForm() {
   let valid = true;
@@ -587,9 +557,7 @@ function validatePaymentForm() {
   return valid;
 }
 
-// =====================================================
 // PAYMENT FORM SUBMIT
-// =====================================================
 
 if (paymentForm) {
   paymentForm.addEventListener("submit", function (event) {
@@ -608,10 +576,7 @@ if (paymentForm) {
     saveOrder();
   });
 }
-
-// =====================================================
 // SAVE ORDER
-// =====================================================
 
 function saveOrder() {
   const total = calculateCartTotal();
@@ -635,9 +600,7 @@ function saveOrder() {
     status: "Order Confirmed",
   };
 
-  // ===================================================
   // SAVE ORDER
-  // ===================================================
 
   const orders = JSON.parse(localStorage.getItem("orders")) || [];
 
@@ -645,9 +608,7 @@ function saveOrder() {
 
   localStorage.setItem("orders", JSON.stringify(orders));
 
-  // ===================================================
   // CLEAR CART
-  // ===================================================
 
   state.cart = [];
 
@@ -655,21 +616,14 @@ function saveOrder() {
 
   renderCart();
 
-  // ===================================================
   // RESET FORM
-  // ===================================================
 
   paymentForm.reset();
 
-  // ===================================================
   // CLOSE MODAL
-  // ===================================================
 
   closePaymentModal();
-
-  // ===================================================
   // SUCCESS MESSAGE
-  // ===================================================
 
   alert(
     "Order confirmed successfully!\n\n" +
